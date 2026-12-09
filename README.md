@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/TuShArRaJpUt-code/Leetcode_Solutions/tree/master/0198-house-robber) |
 | [0980-unique-paths-iii](https://github.com/TuShArRaJpUt-code/Leetcode_Solutions/tree/master/0980-unique-paths-iii) |
 | [1331-rank-transform-of-an-array](https://github.com/TuShArRaJpUt-code/Leetcode_Solutions/tree/master/1331-rank-transform-of-an-array) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/TuShArRaJpUt-code/Leetcode_Solutions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 ## Hash Table
 |  |
 | ------- |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/TuShArRaJpUt-code/Leetcode_Solutions/tree/master/0020-valid-parentheses) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/TuShArRaJpUt-code/Leetcode_Solutions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 ## Combinatorics
 |  |
 | ------- |
@@ -103,4 +105,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/TuShArRaJpUt-code/Leetcode_Solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/TuShArRaJpUt-code/Leetcode_Solutions/tree/master/0111-minimum-depth-of-binary-tree) |
+## Queue
+|  |
+| ------- |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/TuShArRaJpUt-code/Leetcode_Solutions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+## Simulation
+|  |
+| ------- |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/TuShArRaJpUt-code/Leetcode_Solutions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 <!---LeetCode Topics End-->
